@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\registerpatientwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:registerpatientwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\appointmentwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:appointmentwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\appointmentwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:appointmentwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\models\\specialist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:models\\specialist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\registerpatientwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:registerpatientwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|c:\\users\\\u043D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\models\\mendaliyevcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87F73E3-C618-4B0A-A0C5-05A87FDB3925}|pacient4.csproj|solutionrelative:models\\mendaliyevcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterPatientWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\RegisterPatientWindow.axaml.cs",
+              "RelativeDocumentMoniker": "RegisterPatientWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\RegisterPatientWindow.axaml.cs",
+              "RelativeToolTip": "RegisterPatientWindow.axaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:02:07.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Specialist.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\Models\\Specialist.cs",
+              "RelativeDocumentMoniker": "Models\\Specialist.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\Models\\Specialist.cs",
+              "RelativeToolTip": "Models\\Specialist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:55:59.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\AppointmentWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AppointmentWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\AppointmentWindow.axaml.cs",
+              "RelativeToolTip": "AppointmentWindow.axaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:03:32.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\AppointmentWindow.axaml",
+              "RelativeDocumentMoniker": "AppointmentWindow.axaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\AppointmentWindow.axaml",
+              "RelativeToolTip": "AppointmentWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-24T11:03:32.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-24T10:32:03.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterPatientWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\RegisterPatientWindow.axaml",
+              "RelativeDocumentMoniker": "RegisterPatientWindow.axaml",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\RegisterPatientWindow.axaml",
+              "RelativeToolTip": "RegisterPatientWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-24T11:02:07.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MainWindow.axaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:31:41.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\Models\\Appointment.cs",
+              "RelativeToolTip": "Models\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:47:06.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MendaliyevContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\Models\\MendaliyevContext.cs",
+              "RelativeDocumentMoniker": "Models\\MendaliyevContext.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0438\u043B\u044C\\source\\repos\\pacient4\\Models\\MendaliyevContext.cs",
+              "RelativeToolTip": "Models\\MendaliyevContext.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAADwv20AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:40:55.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
